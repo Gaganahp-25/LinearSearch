@@ -1,7 +1,7 @@
-public class LinearSearchExample {
+public class LinearSearch {
     public static void main(String[] args) {
         int[] num = {10, 25, 30, 45, 50};
-        int key = 30;  // Element to be searched
+        int key = 30;  
 
         int result = linearSearch(num, key);
 
@@ -21,3 +21,4 @@ public class LinearSearchExample {
         return -1;  
     }
 }
+
